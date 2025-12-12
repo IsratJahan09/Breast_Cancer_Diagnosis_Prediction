@@ -1,11 +1,10 @@
-🩺 Breast Cancer Diagnosis Prediction
-Using KNN & K-Means (Step-by-Step Explained)
+# 🩺 Breast Cancer Diagnosis Prediction  
+### Using KNN & K-Means (Step-by-Step Explained)
 
-This project predicts whether a tumor is Malignant (cancerous) or Benign (non-cancerous) using the Wisconsin Breast Cancer Dataset.
-Two machine learning models are implemented:
+This project predicts whether a tumor is Malignant (cancerous) or Benign (non-cancerous) using the *Wisconsin Breast Cancer Dataset*.
+Two machine learning models are implemented
 
 K-Nearest Neighbors (KNN) — Supervised Classification
-
 K-Means Clustering — Unsupervised Learning
 
 The analysis is performed on the **Breast Cancer Wisconsin Diagnostic Dataset**.
